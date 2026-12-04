@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+app:
+  jwt:
+    # Base64-encoded 256-bit secret key (override with JWT_SECRET env var in production)
+    secret: ${JWT_SECRET:c3ByaW5nYm9vdC1zZWN1cml0eS1oZWxsb3dvcmxkLWRlbW8tc2VjcmV0LWtleS0yMDI2}
+    expiration-ms: 3600000
